@@ -1,10 +1,13 @@
-/* =============================================================================
- *
- * Waybar styles
- *
- * Styles reference: https://github.com/Alexays/Waybar/wiki/Configuration
- *
- * =========================================================================== */
+/*@define-color color1 #994c83;
+@define-color color2 #83994c;
+@define-color color3 #99624c;
+@define-color color4 #994c52;
+@define-color color5 #624c99;
+@define-color color6 #4c9983;
+@define-color color7 #994c83;
+@define-color color8 #83994c;*/
+
+@import "colors-waybar.css";
 
 @keyframes blink-warning {
     70% {
@@ -39,7 +42,8 @@
 window#waybar {
     font-family: Hack Nerd Font, sans-serif;
     font-size: 12px;
-    background-color: rgba(22, 22, 22, 0.7);
+    /*background-color: rgba(22, 22, 22, 0.7);*/
+    background-color: @background;
     color: #cccccc;
     transition-property: background-color;
     transition-duration: .5s;
@@ -49,8 +53,6 @@ window#waybar {
     border-top: 5px solid transparent;
     padding-right: 10px;
     padding-left: 10px;
-    /*border-left: 1px dashed #ffffff;*/
-    /*border-top: 5px solid #ffffff;*/
 }
 
 *.warning {
@@ -92,59 +94,49 @@ window#waybar {
 #workspaces button.visible {
     border-color: #333333;
     color: #ffffff;
-    background-color: #5f676a;
+    background-color: @color2;
 }
 
 #workspaces button.focused {
-    border-color: #4c8399;
+    border-color: @color2;
     color: #ffffff;
-    background-color: rgba(22, 22, 22, 0.35);
+    /*background-color: rgba(22, 22, 22, 0.55);*/
 }
 
 #workspaces button.urgent {
-    border-color: #2f343a;
+    border-color: @color3;
     color: #ffffff;
-    background-color: #900000;
+    /*background-color: #900000;*/
 }
 
-/* Module colors
-    --color-1: #4c8399;
-    --color-2: #994c83;
-    --color-3: #83994c;
-    --color-4: #99624c;
-    --color-5: #624c99;
-    --color-6: #4c9983;
-    --color-7: #834c99;
-*/
-
 #cpu {
-    border-color: #994c83;
+    border-color: @color1;
 }
 
 #memory {
-    border-color: #83994c;
+    border-color: @color2;
 }
 
 #disk {
-    border-color: #99624c;
+    border-color: @color3;
 }
 
 #battery {
-    border-color: #994c52;
+    border-color: @color4;
 }
 
 #backlight {
-    border-color: #99624c;
+    border-color: @color5;
 }
 
 #network {
-    border-color: #624c99;
+    border-color: @color6;
 }
 
 #pulseaudio {
-    border-color: #4c9983;
+    border-color: @color7;
 }
 
 #clock {
-    border-color: #994c52;
+    border-color: @color8;
 }

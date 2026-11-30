@@ -33,7 +33,7 @@
         "battery",
         "network",
         //"temperature",
-        //"backlight",
+        "backlight",
         //"idle_inhibitor",
         "pulseaudio",
         "clock#date",

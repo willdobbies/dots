@@ -27,3 +27,4 @@ if [ -d "$HOME/.local/bin" ] ; then
 fi
 
 export GOPATH="$HOME/.local/share/go/"
+export CARGO_HOME="$HOME/.local/cargo"

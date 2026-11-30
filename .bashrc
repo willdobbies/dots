@@ -60,6 +60,7 @@ fi
 
 # add local bin to $PATH
 export PATH="$PATH:$HOME/.local/bin"
+export PATH="$PATH:$HOME/.npm/bin"
 
 # load custom aliases
 if [ -f "$HOME/.bash_aliases" ]; then
@@ -73,9 +74,9 @@ if [ -x "$(command -v fzf)" ]; then
 fi
 
 # zoxide integration
-if [ -x "$(command -v zoxide)" ]; then
-    eval "$(zoxide init bash)"
-fi
+# if [ -x "$(command -v zoxide)" ]; then
+#     eval "$(zoxide init bash)"
+# fi
 
 # yazi quit on cd
 function y() {
@@ -100,3 +101,11 @@ fi
 if [ -z "${DISPLAY}" ] && [ "${XDG_VTNR}" -eq 1 ]; then 
   exec niri-session
 fi
+
+# export NVM_DIR="$HOME/.nvm"
+# [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+# [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+export NVM_DIR="$HOME/.local/nvm"
+#[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+#[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
