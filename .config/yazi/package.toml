@@ -18,5 +18,15 @@ use = "yazi-rs/plugins:mount"
 rev = "1ef5fe0"
 hash = "f0dcc0ea71d5c59ce0d527f4b8a3937b"
 
+[[plugin.deps]]
+use = "walldmtd/krita-preview"
+rev = "2a1e66e"
+hash = "b2ae411155320dfc312e0be472978144"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:toggle-pane"
+rev = "1ef5fe0"
+hash = "5b2fbef7d1513ce38ff72623a071a5e"
+
 [flavor]
 deps = []

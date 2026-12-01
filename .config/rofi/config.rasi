@@ -4,4 +4,5 @@ configuration {
  show-icons: true;
 }
 
-@theme "/home/cj/.local/share/rofi/themes/spotlight-dark.rasi"
+@theme "~/.local/share/rofi/themes/spotlight-dark.rasi"
+@import "matugen.rasi"
